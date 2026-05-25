@@ -30,7 +30,7 @@ Rather than building a polished application immediately, this project is focused
 
 ---
 
-## Current Status 🚧
+## Current Status 🧪
 
 This project is currently in proof-of-concept development.
 
